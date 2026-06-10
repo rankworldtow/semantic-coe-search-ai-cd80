@@ -1,4 +1,4 @@
-# 
+# Open Source Semantic Code Search extensions. Featuring prompt-engineering and version-control — optimized for maximum performance and efficiency.
 
 
 
